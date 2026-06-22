@@ -1,4 +1,4 @@
-# Project Overview
+# agrinet
 
 田んぼの環境データをLoRaWANで収集する実証実験
 
@@ -12,10 +12,10 @@
 
 ## Directory Structure
 
-| ディレクトリ | 内容 |
-| --- | --- |
-| `lib/Sensors/` | センサライブラリ |
-| `src/tests/sensor.cpp` | センサ動作確認 |
+| ディレクトリ           | 内容             |
+| ---------------------- | ---------------- |
+| `lib/Sensors/`         | センサライブラリ |
+| `src/tests/sensor.cpp` | センサ動作確認   |
 | `src/tests/node_a.cpp` | 省電力子機テスト |
 
 ## Hardware
